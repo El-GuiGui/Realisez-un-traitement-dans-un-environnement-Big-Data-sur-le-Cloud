@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data et sorties volumineuses
+data/sample/*
+data/Test/*
+data/Training/*
+out/features/
+out/pca/
+*.parquet
+*.csv
+
+# AWS et secrets
+*.pem
+.env
+.aws/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+
+# Other
+note.txt
+other.txt
+zzzzz.txt

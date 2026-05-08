@@ -1,0 +1,15 @@
+pyspark>=3.3,<3.6
+tensorflow>=2.12,<2.16
+pillow
+pandas>=1.5,<2.3
+numpy<2.0
+pyarrow
+scikit-learn
+jupyter
+notebook
+ipykernel
+matplotlib
+boto3
+s3fs
+fsspec
+seaborn
