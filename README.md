@@ -1,6 +1,6 @@
 # Projet 11 — Fruits!
 
-Mise en place d'une chaîne de traitement Big Data sur AWS pour la classification d'images de fruits, dans le cadre du parcours OpenClassrooms Data Scientist.
+Mise en place d'une chaîne de traitement Big Data sur AWS pour la classification d'images de fruits, dans le cadre du parcours OpenClassrooms AI Engineer.
 
 Projet réalisé dans un contexte de start-up AgriTech fictive (Fruits!) qui prépare une application mobile grand public d'identification de fruits par photo. L'objectif de ce projet n'est pas d'entraîner un modèle, mais de poser les briques d'une chaîne de prétraitement Big Data prête à passer à l'échelle.
 
@@ -30,8 +30,8 @@ proj11/
 │   └── bootstrap-emr.sh         # Script d'installation des packages sur le cluster EMR
 │
 ├── data/
-│   ├── Test/                    # Dataset Fruits-360 complet (~22 700 images)
-│   ├── sample/                  # Sous-échantillon utilisé en local
+│   ├── Test/                    # Dataset Fruits-360 complet (~22 700 images) avec leur 131 sous dossiers respectifs représentant les différentes classes.
+│   ├── sample/                  # Sous-échantillon utilisé en local (généré via scripts pour réduires)
 │   └── Results/                 # Sorties du fichier de réduction de dimension sous forme de matrice écrite sur csv
 │
 ├── notebooks/
@@ -50,15 +50,15 @@ proj11/
 ├── out/                         # Sorties intermédiaires (parquet, CSV)
 ├── .gitignore
 ├── README.md
-├── requirements.txt
-└── note.txt
+└── requirements.txt
+
 ```
 
 ---
 
 ## Prérequis
 
-### Environnement local (WSL2 Ubuntu recommandé)
+### Environnement local (via WSL2 Ubuntu)
 
 | Composant | Version                |
 | --------- | ---------------------- |
@@ -160,4 +160,4 @@ Notebook complémentaire qui charge la matrice PCA et évalue qualitativement le
 
 ---
 
-Le fichier de réduction de dimension sous forme de matrice écrite sur csv ce trouve dans -> data/Results/.
+Le fichier de réduction de dimension sous forme de matrice écrite sur csv se trouve dans -> data/Results/.
